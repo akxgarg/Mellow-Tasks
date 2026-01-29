@@ -25,8 +25,8 @@ A sleek and minimal **task manager** built with **React + Vite**, designed for s
 ### ⚙️ Getting Started
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/neotask.git
-cd neotask
+git clone https://github.com/your-username/LimeTray-Assessment.git
+cd LimeTray-Assessment
 
 # Install dependencies
 npm install
